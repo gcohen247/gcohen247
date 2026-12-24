@@ -22,13 +22,9 @@ I'm currently preparing for the **CompTIA Security+ certification** while contin
 
 | Skill | Associated Project |
 |-----------------------------------------------|----------------------------|
-| Network Reconnaissance & Service Enumeration | [Network Security Assessment](projects/network-service-enumeration/README.md) |
-| Linux Security & System Administration | [Encrypted Ubuntu Server](projects/ubuntu-encrypted-boot/README.md) |
-| Encryption & SSH Key Authentication | [Secure Remote Server Access](projects/ubuntu-encrypted-boot/README.md) |
-| DNS Security & Network Filtering | [Pi-hole DNS Security](projects/pihole-dns-security/README.md) |
-| Endpoint Investigation & Troubleshooting | [Windows Endpoint Investigation](projects/windows-endpoint-policy/README.md) |
-| Network Diagnostics & TCP/IP Troubleshooting | [Network Diagnostics](projects/network-diagnostics/README.md) |
-| Containerization & Self-Hosted Infrastructure | [Docker & Self-Hosted Services](projects/self-hosted-services/README.md) |
+| Network Reconnaissance & Service Enumeration | [Network Security Assessment](https://github.com/gcohen247/Gabriel-Cohen/issues/1) | |
+| DNS Security & Network Filtering | [Pi-hole DNS Security](https://github.com/gcohen247/Gabriel-Cohen/issues/2) |
+| Containerization & Self-Hosted Infrastructure | [Docker & Self-Hosted Services](https://github.com/gcohen247/Gabriel-Cohen/issues/3) |
 
 ## Tools
 
@@ -78,20 +74,7 @@ I'm currently preparing for the **CompTIA Security+ certification** while contin
 
 ## Projects
 
-### 🔐 [Encrypted Ubuntu Server & Remote SSH Authentication](projects/ubuntu-encrypted-boot/README.md)
-
-Built a Linux home server using repurposed hardware and implemented full-disk encryption with remote SSH-based unlocking.
-
-- Installed and configured Ubuntu Server.
-- Implemented LUKS disk encryption.
-- Configured SSH public-key authentication using Ed25519.
-- Deployed Dropbear SSH for remote unlocking during system startup.
-- Configured early-boot networking and necessary drivers.
-- Troubleshot authentication and networking issues.
-
-**Technologies:** Ubuntu Server, LUKS, SSH, Dropbear, Ed25519
-
-### 🔎 [Network Reconnaissance & Service Enumeration](projects/network-service-enumeration/README.md)
+### 🔎 [Network Reconnaissance & Service Enumeration](https://github.com/gcohen247/Gabriel-Cohen/issues/1)
 
 Investigated an unidentified device on my local network to identify exposed services and assess potential security concerns.
 
@@ -103,19 +86,7 @@ Investigated an unidentified device on my local network to identify exposed serv
 
 **Technologies:** Kali Linux, Nmap, TCP/IP, Telnet, RTSP
 
-### 🖥️ [Windows Endpoint Policy Investigation](projects/windows-endpoint-policy/README.md)
-
-Investigated an unexpected application restriction on a Windows computer and traced the problem to a restrictive system policy.
-
-- Analyzed application behavior using Sysinternals Process Monitor.
-- Investigated Windows process activity and system restrictions.
-- Identified a restrictive Windows Registry policy.
-- Tested configuration changes to determine the root cause.
-- Restored normal application functionality.
-
-**Technologies:** Windows, Sysinternals Process Monitor, Windows Registry
-
-### 🌐 [Pi-hole DNS Security & Filtering](projects/pihole-dns-security/README.md)
+### 🌐 [Pi-hole DNS Security & Filtering](https://github.com/gcohen247/Gabriel-Cohen/issues/2)
 
 Deployed and configured a DNS filtering solution on a self-hosted Ubuntu Server.
 
@@ -127,29 +98,17 @@ Deployed and configured a DNS filtering solution on a self-hosted Ubuntu Server.
 
 **Technologies:** Ubuntu Server, Pi-hole, DNS, systemd-resolved
 
-### 🐳 [Docker & Self-Hosted Infrastructure](projects/self-hosted-services/README.md)
+### 🐳 [Docker & Self-Hosted Infrastructure](https://github.com/gcohen247/Gabriel-Cohen/issues/3)
 
 Deployed and administered self-hosted services in a Linux environment.
 
 - Installed and configured Docker-based applications.
 - Worked with container management tools.
-- Deployed services including Immich and CasaOS.
 - Configured administrative interfaces and network connectivity.
-- Troubleshot application deployment and service accessibility.
+- Successfully backed up android photos on Ubuntu Server using Immich.
 
-**Technologies:** Docker, Docker Compose, CasaOS, Portainer, Cockpit, Immich
+**Technologies:** Docker, Docker Compose, Portainer, Immich
 
-### 📡 [Network Performance & Connectivity Investigation](projects/network-diagnostics/README.md)
-
-Investigated intermittent network latency affecting online application performance.
-
-- Performed network connectivity and latency testing.
-- Compared Wi-Fi and Ethernet performance.
-- Investigated network adapter settings.
-- Modified network power-management configurations.
-- Analyzed connectivity results to isolate possible causes.
-
-**Technologies:** Windows, TCP/IP, Wi-Fi, Ethernet, Ping
 
 ---
 
