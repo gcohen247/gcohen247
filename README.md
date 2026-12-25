@@ -1,9 +1,5 @@
 # Hi, I'm Gabriel 👋
 
-<a href="https://www.linkedin.com/in/gabriel-cohen-247gc/">
-  <img src="https://img.shields.io/badge/-LinkedIn-0072B1?&style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
 I'm an IT professional with approximately two years of experience in enterprise technical support, system administration, networking, and troubleshooting.
 
 Currently working as an **IT Support Analyst at Deloitte**, I support enterprise systems across Windows, macOS, and Linux environments. My experience includes troubleshooting authentication issues, managing access restrictions, supporting endpoint security, and resolving hardware, software, and network problems.
